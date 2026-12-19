@@ -1,0 +1,77 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		53E6EE15EDBEB4710C169A47 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1CB4B5A2407FA5CF5B6E3E2 /* AppModel.swift */; };
+		CA1D9AF73EF8DE71FBAB0220 /* Backups.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11D7A42DE27CB1572248EE0E /* Backups.swift */; };
+		07A7AA609D407E42CDB20904 /* Entry.swift in Sources */ = {isa = PBXBuildFile; fileRef = E700861FF371DC9C65BE4F63 /* Entry.swift */; };
+		EBE20EFD569356CFC7B1927F /* FolderArt.swift in Sources */ = {isa = PBXBuildFile; fileRef = B571C07FFEB3ED3E33CFA060 /* FolderArt.swift */; };
+		B1135E98721AFEF79C5893A7 /* FolderIcons.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AB3CDBB1FDBB4E45699E1EE /* FolderIcons.swift */; };
+		D46198E3E5B055A111EF0F93 /* PhotoArt.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4DDAD92697717A3AB9BA1E0 /* PhotoArt.swift */; };
+		1C76BDB2363D52302EDD4234 /* Pictures.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0DCF4F07B135B18F1DABA020 /* Pictures.swift */; };
+		E0665E12710849236E6EDBA9 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = E173A5819834B15415300D4C /* Theme.swift */; };
+		42629CF18AA6F288444B01F3 /* Views.swift in Sources */ = {isa = PBXBuildFile; fileRef = 161D1F69690F45307AAAF287 /* Views.swift */; };
+		22B60578124E6FAA6365E3DD /* Foicon.icon in Resources */ = {isa = PBXBuildFile; fileRef = 084FFD80F225E6EE53558845 /* Foicon.icon */; };
+		95C44618CEAC834C2E31FFA9 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A1E2BEBEB2C7F5D0499F536E /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		F1CB4B5A2407FA5CF5B6E3E2 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		11D7A42DE27CB1572248EE0E /* Backups.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Backups.swift; sourceTree = "<group>"; };
+		E700861FF371DC9C65BE4F63 /* Entry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Entry.swift; sourceTree = "<group>"; };
+		B571C07FFEB3ED3E33CFA060 /* FolderArt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FolderArt.swift; sourceTree = "<group>"; };
+		4AB3CDBB1FDBB4E45699E1EE /* FolderIcons.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FolderIcons.swift; sourceTree = "<group>"; };
+		A4DDAD92697717A3AB9BA1E0 /* PhotoArt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoArt.swift; sourceTree = "<group>"; };
+		0DCF4F07B135B18F1DABA020 /* Pictures.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Pictures.swift; sourceTree = "<group>"; };
+		E173A5819834B15415300D4C /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		161D1F69690F45307AAAF287 /* Views.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views.swift; sourceTree = "<group>"; };
+		084FFD80F225E6EE53558845 /* Foicon.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = IconComposer/Foicon.icon; sourceTree = "<group>"; };
+		A1E2BEBEB2C7F5D0499F536E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		FBED811CE3B3A1E4709E3EFE /* Foicon.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Foicon.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1525D8955708348793DF5329 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0C35498F35CD0E9D7882DB7E = {isa = PBXGroup; children = (B9E0ABE4C6ED6882CBD868E6 /* foicon */, A1E2BEBEB2C7F5D0499F536E /* Assets.xcassets */, 084FFD80F225E6EE53558845 /* Foicon.icon */, 31AFC66DC97272997C59715C /* Products */, ); sourceTree = "<group>"; };
+		B9E0ABE4C6ED6882CBD868E6 /* foicon */ = {isa = PBXGroup; children = (F1CB4B5A2407FA5CF5B6E3E2 /* AppModel.swift */, 11D7A42DE27CB1572248EE0E /* Backups.swift */, E700861FF371DC9C65BE4F63 /* Entry.swift */, B571C07FFEB3ED3E33CFA060 /* FolderArt.swift */, 4AB3CDBB1FDBB4E45699E1EE /* FolderIcons.swift */, A4DDAD92697717A3AB9BA1E0 /* PhotoArt.swift */, 0DCF4F07B135B18F1DABA020 /* Pictures.swift */, E173A5819834B15415300D4C /* Theme.swift */, 161D1F69690F45307AAAF287 /* Views.swift */, ); path = foicon; sourceTree = "<group>"; };
+		31AFC66DC97272997C59715C /* Products */ = {isa = PBXGroup; children = (FBED811CE3B3A1E4709E3EFE /* Foicon.app */, ); name = Products; sourceTree = "<group>"; };
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		BDEDF4592CA6F1DB1F93C1EE /* foicon */ = {isa = PBXNativeTarget; buildConfigurationList = E2D7E0F7D01C8C25B40A5A0F; buildPhases = (1B97CCA83636FF834B21B4C4 /* Sources */, 1525D8955708348793DF5329 /* Frameworks */, B6BC3BF8AEAB028F52621D91 /* Resources */, ); buildRules = (); dependencies = (); name = foicon; productName = foicon; productReference = FBED811CE3B3A1E4709E3EFE /* Foicon.app */; productType = "com.apple.product-type.application"; };
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		9EAF2B823E76319EAC7E643E /* Project object */ = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = 1; LastSwiftUpdateCheck = 1500; LastUpgradeCheck = 1500; }; buildConfigurationList = 3F107105FE329034E42B2026; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, Base, ); mainGroup = 0C35498F35CD0E9D7882DB7E; productRefGroup = 31AFC66DC97272997C59715C /* Products */; projectDirPath = ""; projectRoot = ""; targets = (BDEDF4592CA6F1DB1F93C1EE /* foicon */, ); };
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B6BC3BF8AEAB028F52621D91 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (95C44618CEAC834C2E31FFA9 /* Assets.xcassets in Resources */, 22B60578124E6FAA6365E3DD /* Foicon.icon in Resources */, ); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1B97CCA83636FF834B21B4C4 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (53E6EE15EDBEB4710C169A47 /* AppModel.swift in Sources */, CA1D9AF73EF8DE71FBAB0220 /* Backups.swift in Sources */, 07A7AA609D407E42CDB20904 /* Entry.swift in Sources */, EBE20EFD569356CFC7B1927F /* FolderArt.swift in Sources */, B1135E98721AFEF79C5893A7 /* FolderIcons.swift in Sources */, D46198E3E5B055A111EF0F93 /* PhotoArt.swift in Sources */, 1C76BDB2363D52302EDD4234 /* Pictures.swift in Sources */, E0665E12710849236E6EDBA9 /* Theme.swift in Sources */, 42629CF18AA6F288444B01F3 /* Views.swift in Sources */, ); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		BF8CA089125DC587A2C3E080 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; CLANG_ENABLE_OBJC_ARC = YES; ENABLE_USER_SCRIPT_SANDBOXING = NO; MACOSX_DEPLOYMENT_TARGET = 13.0; SDKROOT = macosx; SWIFT_VERSION = 5.0; DEBUG_INFORMATION_FORMAT = dwarf; ENABLE_TESTABILITY = YES; GCC_OPTIMIZATION_LEVEL = 0; ONLY_ACTIVE_ARCH = YES; SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; }; name = Debug; };
+		63E75AC08F753D1EFF7E6E51 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; CLANG_ENABLE_OBJC_ARC = YES; ENABLE_USER_SCRIPT_SANDBOXING = NO; MACOSX_DEPLOYMENT_TARGET = 13.0; SDKROOT = macosx; SWIFT_VERSION = 5.0; DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym"; SWIFT_COMPILATION_MODE = wholemodule; }; name = Release; };
+		93A7DF94AF2B051FBFB35A7B /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = Foicon; CODE_SIGN_STYLE = Automatic; CODE_SIGN_IDENTITY = "-"; CURRENT_PROJECT_VERSION = 1; ENABLE_HARDENED_RUNTIME = NO; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = Foicon; INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities"; INFOPLIST_KEY_NSHumanReadableCopyright = "MIT licence, bunduuk"; LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/../Frameworks"); MARKETING_VERSION = 0.1.0; PRODUCT_BUNDLE_IDENTIFIER = io.github.bunduuk.foicon; PRODUCT_NAME = Foicon; SWIFT_EMIT_LOC_STRINGS = NO; }; name = Debug; };
+		321A3E0AD74E1677A4D19783 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = Foicon; CODE_SIGN_STYLE = Automatic; CODE_SIGN_IDENTITY = "-"; CURRENT_PROJECT_VERSION = 1; ENABLE_HARDENED_RUNTIME = NO; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = Foicon; INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities"; INFOPLIST_KEY_NSHumanReadableCopyright = "MIT licence, bunduuk"; LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/../Frameworks"); MARKETING_VERSION = 0.1.0; PRODUCT_BUNDLE_IDENTIFIER = io.github.bunduuk.foicon; PRODUCT_NAME = Foicon; SWIFT_EMIT_LOC_STRINGS = NO; }; name = Release; };
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3F107105FE329034E42B2026 = {isa = XCConfigurationList; buildConfigurations = (BF8CA089125DC587A2C3E080 /* Debug */, 63E75AC08F753D1EFF7E6E51 /* Release */, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		E2D7E0F7D01C8C25B40A5A0F = {isa = XCConfigurationList; buildConfigurations = (93A7DF94AF2B051FBFB35A7B /* Debug */, 321A3E0AD74E1677A4D19783 /* Release */, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+/* End XCConfigurationList section */
+	};
+	rootObject = 9EAF2B823E76319EAC7E643E /* Project object */;
+}

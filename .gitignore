@@ -1,0 +1,9 @@
+.DS_Store
+build/
+dist/
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/
+# never commit official logos or other people's artwork used for private icons
+private-icons/
+# local working notes
+CLAUDE.md
