@@ -89,4 +89,26 @@ if [ -f "$PHOTO" ]; then
   check "a photo looks different in every style"  '[ "$(md5 -q "$WORK"/style-*.png | sort -u | wc -l | tr -d " ")" = 15 ]'
 fi
 
+# Updates: a copy of the app updates itself from a pretend release on disk
+mkdir -p "$WORK/up/rel"
+ditto "${BIN%/Contents/MacOS/Foicon}" "$WORK/up/Foicon.app"; ditto "${BIN%/Contents/MacOS/Foicon}" "$WORK/up/rel/Foicon.app"
+/usr/libexec/PlistBuddy -c "Set :CFBundleShortVersionString 99.0.0" "$WORK/up/rel/Foicon.app/Contents/Info.plist"
+codesign --force --deep -s - "$WORK/up/rel/Foicon.app" 2>/dev/null
+ditto -c -k --keepParent "$WORK/up/rel/Foicon.app" "$WORK/up/Foicon-99.0.0.zip"
+feed() {   # feed <version> <sha256>: writes the pretend GitHub answer
+  printf '{"tag_name":"v%s","html_url":"https://github.com/bunduuk/foicon/releases","assets":[{"name":"Foicon-%s.zip","browser_download_url":"file://%s","digest":"sha256:%s"}]}' \
+    "$1" "$1" "$WORK/up/Foicon-99.0.0.zip" "$2" > "$WORK/up/feed.json"
+}
+up() { FOICON_UPDATE_FEED="file://$WORK/up/feed.json" "$WORK/up/Foicon.app/Contents/MacOS/Foicon" --cli update; }
+ver() { /usr/libexec/PlistBuddy -c "Print CFBundleShortVersionString" "$WORK/up/Foicon.app/Contents/Info.plist"; }
+NOW=$(ver); SUM=$(shasum -a 256 "$WORK/up/Foicon-99.0.0.zip" | cut -d" " -f1)
+feed 0.0.1 "$SUM"; up >/dev/null
+check "an older release is ignored"             '[ "$(ver)" = "$NOW" ]'
+feed 99.0.0 "${SUM//[0-9]/0}"
+check "a changed download is refused"           '! up 2>/dev/null && [ "$(ver)" = "$NOW" ]'
+feed 99.0.1 "$SUM"; cp "$WORK/up/Foicon-99.0.0.zip" "$WORK/up/Foicon-99.0.1.zip"
+check "a download of the wrong version is refused" '! up 2>/dev/null && [ "$(ver)" = "$NOW" ]'
+feed 99.0.0 "$SUM"; up >/dev/null
+check "Foicon updates itself"                   '[ "$(ver)" = 99.0.0 ] && codesign --verify --deep --strict "$WORK/up/Foicon.app"'
+
 echo "all $pass checks passed (work folder: $WORK)"

@@ -23,6 +23,7 @@ enum CLI {
       status <folder>                  show whether the folder has a custom icon
       backups <folder>                 list the folder's backups, newest first
       restore <folder> [n]             put backup n back (default 0, the newest)
+      update [--check]                 install the newest version of Foicon, or only look for one
     """
 
     @MainActor static func run(_ a: [String]) -> Int32 {
@@ -48,6 +49,7 @@ enum CLI {
                     else if let p = Peek(rawValue: arg) { model.theme.peek = p }
                     else if let st = FolderStyle(rawValue: arg) { model.theme.style = st }
                     else if let d = Decoration(rawValue: arg), d != .none { model.theme.decoration = d }
+                    else if arg == "update-now" { Task { await Updater.shared.check() } }
                     else if arg == "apply-now" { wantApply = true }
                     else if arg == "art-photo" { wantArt = true }
                     else if arg == "customise" { model.setCustomising(true) }
@@ -70,6 +72,22 @@ enum CLI {
                 view.cacheDisplay(in: view.bounds, to: rep)
                 try rep.representation(using: .png, properties: [:])?.write(to: folderArg(a[1]))
                 print("written \(a[1])")
+            case ("update", _):
+                let check = a.contains("--check")
+                var result: Int32?
+                Task { @MainActor in
+                    do {
+                        guard let o = try await Updater.latest(), Updater.isNewer(o.version, than: Updater.current) else {
+                            print("Foicon \(Updater.current) is the latest version."); result = 0; return
+                        }
+                        if check { print("Foicon \(o.version) is available."); result = 0; return }
+                        guard Updater.canReplaceItself else { throw Updater.Failure("Move Foicon to your Applications folder so it can update itself.") }
+                        try Updater.shared.install(try await Updater.fetch(o))
+                        print("Updated to Foicon \(o.version)."); result = 0
+                    } catch { result = fail(error.localizedDescription) }
+                }
+                while result == nil { RunLoop.main.run(until: Date().addingTimeInterval(0.05)) }
+                return result!
             case ("presets", _):
                 Presets.all.forEach { print($0.id) }
             case ("render", 3...):

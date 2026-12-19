@@ -382,6 +382,8 @@ struct Sidebar: View {
 
             Spacer(minLength: 12)
 
+            UpdateCard().padding(.bottom, 14)
+
             VStack(spacing: 8) {
                 if model.applied {
                     Button { model.startNew() } label: { Label("Create another icon", systemImage: "plus") }

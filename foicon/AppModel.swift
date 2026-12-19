@@ -13,6 +13,7 @@ struct FoiconApp: App {
         .windowStyle(.hiddenTitleBar)
         .windowResizability(.contentSize)
         .commands {
+            CommandGroup(after: .appInfo) { UpdateMenu(model: model) }
             CommandGroup(replacing: .newItem) {
                 Button("New Icon") { model.startNew() }.keyboardShortcut("n")
                 Button("Choose Folder…") { model.chooseFolder() }.keyboardShortcut("o")
@@ -25,7 +26,9 @@ struct FoiconApp: App {
 }
 
 final class AppDelegate: NSObject, NSApplicationDelegate {
+    func applicationDidFinishLaunching(_ notification: Notification) { Updater.shared.start() }
     func applicationShouldTerminateAfterLastWindowClosed(_ sender: NSApplication) -> Bool { true }
+    func applicationWillTerminate(_ notification: Notification) { Updater.shared.installOnQuit() }
 }
 
 @MainActor
